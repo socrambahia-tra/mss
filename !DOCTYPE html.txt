@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Curso Consórcio Inteligente – Página de Vendas</title>
+    <style>
+        body { font-family: 'Segoe UI', Arial, sans-serif; margin: 0; padding: 0; background: #f0f2f5; color: #222; }
+        header { background: linear-gradient(135deg, #0f172a, #1e3a8a); color: #fff; padding: 80px 20px; text-align: center; }
+        h1 { font-size: 48px; margin: 0; font-weight: 700; }
+        h2 { color: #1e3a8a; font-size: 26px; margin-bottom: 10px; }
+        p { font-size: 18px; line-height: 1.6; }
+        .section { max-width: 1100px; margin: 40px auto; background: #fff; padding: 40px; border-radius: 16px; box-shadow: 0 6px 20px rgba(0,0,0,0.08); }
+        .cta { background: #10b981; color: #fff; text-align: center; padding: 25px; border-radius: 14px; margin-top: 20px; font-size: 26px; cursor: pointer; font-weight: bold; transition: 0.3s; }
+        .cta:hover { background: #0d8f68; transform: scale(1.03); }
+        ul { line-height: 1.9; font-size: 18px; }
+        .price-box { text-align: center; padding: 40px; background: #f9fafb; border-radius: 16px; border: 2px solid #e5e7eb; }
+        .price { font-size: 52px; color: #10b981; margin: 0; font-weight: bold; }
+        footer { background: #0f172a; color: #fff; text-align: center; padding: 25px; margin-top: 60px; font-size: 16px; letter-spacing: 1px; }
+        .highlight { background: #dbeafe; padding: 10px 14px; border-radius: 8px; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Curso Consórcio Inteligente</h1>
+        <p style="font-size: 22px; max-width: 800px; margin: 20px auto;">O treinamento mais completo do Brasil para quem quer ser contemplado rápido, investir com segurança e construir um patrimônio sólido usando consórcios.</p>
+    </header>
+
+    <div class="section">
+        <h2>🔥 O que é o Consórcio Inteligente?</h2>
+        <p>Um método estruturado passo a passo desenvolvido para ensinar qualquer pessoa — mesmo leiga — a dominar consórcios, acelerar contemplações e transformar isso em um modelo de investimento ou negócio altamente lucrativo.</p>
+        <p class="highlight">Do básico ao avançado. Do zero ao investidor profissional.</p>
+    </div>
+
+    <div class="section">
+        <h2>📘 Conteúdo do Curso</h2>
+        <ul>
+            <li>🔹 Entendimento completo do sistema de consórcios</li>
+            <li>🔹 Técnicas práticas para acelerar a contemplação</li>
+            <li>🔹 Como escolher os melhores grupos e administradoras</li>
+            <li>🔹 Método para usar imóveis para pagar a carta</li>
+            <li>🔹 Estratégia avançada de multiplicação de cartas</li>
+            <li>🔹 Como montar uma consultoria profissional de consórcios</li>
+            <li>🔹 Como vender consultoria pela internet</li>
+            <li>🔹 Gestão patrimonial e plano de expansão</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>🎯 Para quem é o curso?</h2>
+        <ul>
+            <li>✔ Pessoas que querem investir com segurança</li>
+            <li>✔ Quem busca contemplação rápida</li>
+            <li>✔ Quem quer montar uma consultoria e ganhar dinheiro online</li>
+            <li>✔ Quem deseja construir patrimônio com imóveis</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>💼 Bônus Exclusivos</h2>
+        <ul>
+            <li>📄 Modelo de contrato para consultoria</li>
+            <li>🗣 Roteiros profissionais de vendas</li>
+            <li>📊 Planilhas completas de análise de grupos e lances</li>
+            <li>📘 Apostila profissional em PDF</li>
+            <li>🎁 Template de apresentação para clientes</li>
+        </ul>
+    </div>
+
+    <div class="section price-box">
+        <h2 style="font-size: 32px;">💰 Oferta Exclusiva de Lançamento</h2>
+        <p style="font-size: 22px;">De <del>R$ 497,00</del> por apenas:</p>
+        <p class="price">R$ 97,00</p>
+        <p style="font-size: 18px; margin-bottom: 20px;">Pagamento único • Acesso vitalício • Atualizações gratuitas</p>
+        <div class="cta">QUERO GARANTIR MINHA VAGA AGORA</div>
+    </div>
+
+    <footer>
+        © 2025 Curso Consórcio Inteligente — Todos os direitos reservados.
+    </footer>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
